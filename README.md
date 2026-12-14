@@ -4,9 +4,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/bharvi-u/Leetcode-Submissions/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/bharvi-u/Leetcode-Submissions/tree/master/0136-single-number) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/bharvi-u/Leetcode-Submissions/tree/master/0136-single-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/bharvi-u/Leetcode-Submissions/tree/master/0088-merge-sorted-array) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/bharvi-u/Leetcode-Submissions/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
